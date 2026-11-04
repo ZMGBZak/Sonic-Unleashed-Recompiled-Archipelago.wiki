@@ -4,7 +4,7 @@ Already have Sonic Unleashed Recompiled installed?
 
 You do not need to repeat the game setup if your existing installation is already working.
 
-Download the Sonic X Archipelago files : https://github.com/ZMGBZak/Sonic-Unleashed-Recompiled-Archipelago/releases/tag/v0.8.0-beta.1
+Download the Sonic X Archipelago files
 
 - Back up your existing installation and your saves files.
 - Close the game completely.
